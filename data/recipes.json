@@ -16,5 +16,380 @@
       "ser żółty"
     ],
     "url": null
+  },
+  {
+    "name": "Jajecznica",
+    "ingredients": ["jajko", "masło", "sól", "pieprz", "szczypiorek"],
+    "url": null
+  },
+  {
+    "name": "Spaghetti aglio e olio",
+    "ingredients": ["makaron spaghetti", "czosnek", "oliwa z oliwek", "papryczka chili", "sól"],
+    "url": null
+  },
+  {
+    "name": "Naleśniki",
+    "ingredients": ["mąka", "mleko", "jajko", "olej", "sól"],
+    "url": null
+  },
+  {
+    "name": "Kanapka z jajkiem",
+    "ingredients": ["chleb", "jajko", "majonez", "sól"],
+    "url": null
+  },
+  {
+    "name": "Sałatka grecka",
+    "ingredients": ["pomidor", "ogórek", "ser feta", "cebula", "oliwki", "oliwa z oliwek"],
+    "url": null
+  },
+  {
+    "name": "Zupa pomidorowa z makaronem",
+    "ingredients": ["bulion", "koncentrat pomidorowy", "makaron", "śmietana", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Placki ziemniaczane",
+    "ingredients": ["ziemniak", "jajko", "mąka", "cebula", "sól", "olej"],
+    "url": null
+  },
+  {
+    "name": "Spaghetti bolognese",
+    "ingredients": ["makaron spaghetti", "mięso mielone", "przecier pomidorowy", "cebula", "czosnek", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Ryż z warzywami",
+    "ingredients": ["ryż", "marchew", "groszek", "cebula", "olej", "sól"],
+    "url": null
+  },
+  {
+    "name": "Kurczak z ryżem",
+    "ingredients": ["pierś z kurczaka", "ryż", "cebula", "olej", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Zapiekanka makaronowa",
+    "ingredients": ["makaron", "ser żółty", "szynka", "śmietana", "sól"],
+    "url": null
+  },
+  {
+    "name": "Owsianka z bananem",
+    "ingredients": ["płatki owsiane", "mleko", "banan", "miód"],
+    "url": null
+  },
+  {
+    "name": "Szakszuka",
+    "ingredients": ["jajko", "pomidor z puszki", "cebula", "papryka", "czosnek", "olej", "sól"],
+    "url": null
+  },
+  {
+    "name": "Kotlet schabowy",
+    "ingredients": ["schab", "jajko", "mąka", "bułka tarta", "olej", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Makaron z pesto",
+    "ingredients": ["makaron", "pesto", "parmezan"],
+    "url": null
+  },
+  {
+    "name": "Kasza z gulaszem",
+    "ingredients": ["kasza gryczana", "mięso wieprzowe", "cebula", "przecier pomidorowy", "papryka", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Zupa ogórkowa",
+    "ingredients": ["ogórek kiszony", "ziemniak", "marchew", "bulion", "śmietana", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Racuchy z jabłkiem",
+    "ingredients": ["mąka", "mleko", "jajko", "jabłko", "cukier", "drożdże", "olej"],
+    "url": null
+  },
+  {
+    "name": "Kanapka z pastą jajeczną",
+    "ingredients": ["chleb", "jajko", "majonez", "szczypiorek", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Grzanki z czosnkiem",
+    "ingredients": ["chleb", "czosnek", "masło", "pietruszka"],
+    "url": null
+  },
+  {
+    "name": "Pierogi ruskie (farsz)",
+    "ingredients": ["ziemniak", "twaróg", "cebula", "mąka", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Risotto z grzybami",
+    "ingredients": ["ryż arborio", "pieczarki", "cebula", "bulion", "parmezan", "masło", "sól"],
+    "url": null
+  },
+  {
+    "name": "Sałatka caprese",
+    "ingredients": ["pomidor", "mozzarella", "bazylia", "oliwa z oliwek", "sól"],
+    "url": null
+  },
+  {
+    "name": "Zupa krem z dyni",
+    "ingredients": ["dynia", "cebula", "bulion", "śmietana", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Pieczone ziemniaki",
+    "ingredients": ["ziemniak", "olej", "czosnek", "sól", "pieprz", "papryka słodka"],
+    "url": null
+  },
+  {
+    "name": "Tortilla z kurczakiem",
+    "ingredients": ["tortilla", "pierś z kurczaka", "sałata", "pomidor", "jogurt naturalny", "sól"],
+    "url": null
+  },
+  {
+    "name": "Leniwe pierogi",
+    "ingredients": ["twaróg", "mąka", "jajko", "cukier", "masło", "sól"],
+    "url": null
+  },
+  {
+    "name": "Makaron z serem i szynką",
+    "ingredients": ["makaron", "ser żółty", "szynka", "śmietana", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Jajka sadzone z chlebem",
+    "ingredients": ["jajko", "chleb", "masło", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Koktajl bananowy",
+    "ingredients": ["banan", "mleko", "miód", "płatki owsiane"],
+    "url": null
+  },
+  {
+    "name": "Pizza na tortilli",
+    "ingredients": ["tortilla", "przecier pomidorowy", "ser mozzarella", "szynka", "oregano"],
+    "url": null
+  },
+  {
+    "name": "Zupa jarzynowa",
+    "ingredients": ["marchew", "pietruszka", "ziemniak", "seler", "kapusta", "bulion", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Ryż z jabłkiem i cynamonem",
+    "ingredients": ["ryż", "mleko", "jabłko", "cynamon", "cukier"],
+    "url": null
+  },
+  {
+    "name": "Kopytka",
+    "ingredients": ["ziemniak", "mąka", "jajko", "sól"],
+    "url": null
+  },
+  {
+    "name": "Zupa mleczna z makaronem",
+    "ingredients": ["mleko", "makaron", "cukier", "masło"],
+    "url": null
+  },
+  {
+    "name": "Jajko w koszulce z awokado",
+    "ingredients": ["jajko", "awokado", "chleb", "ocet", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Kotlety mielone",
+    "ingredients": ["mięso mielone", "jajko", "cebula", "bułka tarta", "olej", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Gołąbki w sosie pomidorowym",
+    "ingredients": ["kapusta", "mięso mielone", "ryż", "przecier pomidorowy", "cebula", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Bigos",
+    "ingredients": ["kapusta kiszona", "kapusta", "kiełbasa", "boczek", "cebula", "liść laurowy", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Zupa grzybowa",
+    "ingredients": ["suszone grzyby", "ziemniak", "marchew", "śmietana", "bulion", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Barszcz czerwony",
+    "ingredients": ["burak", "bulion", "czosnek", "cytryna", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Sałatka jarzynowa",
+    "ingredients": ["ziemniak", "marchew", "pietruszka", "jajko", "ogórek kiszony", "groszek", "majonez", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Kurczak w sosie śmietanowym",
+    "ingredients": ["pierś z kurczaka", "śmietana", "cebula", "czosnek", "olej", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Makaron z tuńczykiem",
+    "ingredients": ["makaron", "tuńczyk z puszki", "pomidor z puszki", "cebula", "czosnek", "oliwa z oliwek", "sól"],
+    "url": null
+  },
+  {
+    "name": "Zapiekanka ziemniaczana",
+    "ingredients": ["ziemniak", "ser żółty", "śmietana", "czosnek", "masło", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Frytki z piekarnika",
+    "ingredients": ["ziemniak", "olej", "papryka słodka", "sól"],
+    "url": null
+  },
+  {
+    "name": "Naleśniki z serem",
+    "ingredients": ["mąka", "mleko", "jajko", "twaróg", "cukier", "olej"],
+    "url": null
+  },
+  {
+    "name": "Gofry",
+    "ingredients": ["mąka", "mleko", "jajko", "cukier", "masło", "proszek do pieczenia"],
+    "url": null
+  },
+  {
+    "name": "Kanapka z hummusem",
+    "ingredients": ["chleb", "hummus", "ogórek", "pomidor"],
+    "url": null
+  },
+  {
+    "name": "Jogurt z owocami i płatkami",
+    "ingredients": ["jogurt naturalny", "płatki owsiane", "banan", "miód"],
+    "url": null
+  },
+  {
+    "name": "Curry z ciecierzycy",
+    "ingredients": ["ciecierzyca", "mleko kokosowe", "pomidor z puszki", "cebula", "czosnek", "curry", "ryż", "olej", "sól"],
+    "url": null
+  },
+  {
+    "name": "Zupa soczewicowa",
+    "ingredients": ["soczewica", "marchew", "cebula", "ziemniak", "bulion", "czosnek", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Kasza jaglana z jabłkiem",
+    "ingredients": ["kasza jaglana", "mleko", "jabłko", "cynamon", "miód"],
+    "url": null
+  },
+   {
+    "name": "Makaron carbonara",
+    "ingredients": ["makaron", "boczek", "jajko", "parmezan", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Chili con carne",
+    "ingredients": ["mięso mielone", "fasola czerwona", "pomidor z puszki", "cebula", "papryka", "czosnek", "kukurydza", "olej", "sól"],
+    "url": null
+  },
+  {
+    "name": "Tosty francuskie",
+    "ingredients": ["chleb", "jajko", "mleko", "cukier", "masło", "cynamon"],
+    "url": null
+  },
+  {
+    "name": "Omlet z szynką i serem",
+    "ingredients": ["jajko", "szynka", "ser żółty", "masło", "sól"],
+    "url": null
+  },
+  {
+    "name": "Placki z cukinii",
+    "ingredients": ["cukinia", "jajko", "mąka", "czosnek", "olej", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Zupa cebulowa",
+    "ingredients": ["cebula", "bulion", "masło", "chleb", "ser żółty", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Krem z brokułów",
+    "ingredients": ["brokuł", "ziemniak", "cebula", "bulion", "śmietana", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Makaron ze szpinakiem",
+    "ingredients": ["makaron", "szpinak", "czosnek", "śmietana", "parmezan", "sól"],
+    "url": null
+  },
+  {
+    "name": "Pulpety w sosie pomidorowym",
+    "ingredients": ["mięso mielone", "jajko", "bułka tarta", "przecier pomidorowy", "cebula", "olej", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Ryba z piekarnika z ziemniakami",
+    "ingredients": ["filet z ryby", "ziemniak", "cytryna", "masło", "pietruszka", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Kurczak curry z ryżem",
+    "ingredients": ["pierś z kurczaka", "curry", "mleko kokosowe", "cebula", "ryż", "olej", "sól"],
+    "url": null
+  },
+  {
+    "name": "Sałatka z tuńczykiem",
+    "ingredients": ["tuńczyk z puszki", "sałata", "pomidor", "ogórek", "kukurydza", "jogurt naturalny", "sól"],
+    "url": null
+  },
+  {
+    "name": "Sałatka z kurczakiem i ananasem",
+    "ingredients": ["pierś z kurczaka", "ananas", "kukurydza", "ser żółty", "majonez", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Kanapka z awokado i jajkiem",
+    "ingredients": ["chleb", "awokado", "jajko", "cytryna", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Fasolka po bretońsku",
+    "ingredients": ["fasola biała", "kiełbasa", "cebula", "koncentrat pomidorowy", "czosnek", "liść laurowy", "olej", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Zapiekany makaron z mozzarellą",
+    "ingredients": ["makaron", "przecier pomidorowy", "mozzarella", "czosnek", "bazylia", "sól"],
+    "url": null
+  },
+  {
+    "name": "Kluski śląskie",
+    "ingredients": ["ziemniak", "mąka ziemniaczana", "jajko", "sól"],
+    "url": null
+  },
+  {
+    "name": "Jajka faszerowane",
+    "ingredients": ["jajko", "majonez", "szczypiorek", "musztarda", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Ryż z szynką i jajkiem",
+    "ingredients": ["ryż", "szynka", "jajko", "groszek", "olej", "sól"],
+    "url": null
+  },
+  {
+    "name": "Zupa pieczarkowa",
+    "ingredients": ["pieczarki", "ziemniak", "cebula", "bulion", "śmietana", "sól", "pieprz"],
+    "url": null
+  },
+  {
+    "name": "Placuszki bananowe",
+    "ingredients": ["banan", "jajko", "mąka", "mleko", "olej"],
+    "url": null
+  },
+  {
+    "name": "Zapiekanka z cukinii",
+    "ingredients": ["cukinia", "mięso mielone", "ser żółty", "pomidor", "cebula", "sól", "pieprz"],
+    "url": null
   }
 ]
