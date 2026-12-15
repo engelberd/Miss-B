@@ -1,3 +1,4 @@
+
 [
   {
     "name": "Omlet",
@@ -324,5 +325,491 @@
     ],
     "optional_ingredients": [],
     "url": "https://aniagotuje.pl/przepis/racuchy-drozdzowe-z-jablkiem"
+  },
+  {
+    "name": "Grzanki z czosnkiem",
+    "ingredients": [
+      "chleb",
+      "czosnek",
+      "masło"
+    ],
+    "optional_ingredients": [
+      "natka pietruszki",
+      "sól"
+    ],
+    "url": "https://www.mojegotowanie.pl/przepis/grzanki-z-chleba-tostowego"
+  },
+  {
+    "name": "Pierogi ruskie",
+    "ingredients": [
+      "ziemniak",
+      "twaróg",
+      "cebula",
+      "mąka",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "olej"
+    ],
+    "url": "https://www.mojegotowanie.pl/przepis/pierogi-ruskie14"
+  },
+  {
+    "name": "Risotto z grzybami",
+    "ingredients": [
+      "ryż arborio",
+      "pieczarki",
+      "cebula",
+      "bulion",
+      "parmezan",
+      "masło",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "czosnek",
+      "natka pietruszki",
+      "pieprz",
+      "białe wino"
+    ],
+    "url": "https://czarnawisienka.pl/idealnie-kremowe-risotto-z-pieczarkami/"
+  },
+  {
+    "name": "Sałatka caprese",
+    "ingredients": [
+      "pomidor",
+      "mozzarella",
+      "bazylia",
+      "oliwa z oliwek",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "oregano"
+    ],
+    "url": "https://www.mojegotowanie.pl/przepis/pomidory-z-mozzarella"
+  },
+  {
+    "name": "Zupa krem z dyni",
+    "ingredients": [
+      "dynia",
+      "cebula",
+      "bulion",
+      "śmietana",
+      "olej",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "ser feta",
+      "szczypiorek"
+    ],
+    "url": "https://www.przyslijprzepis.pl/przepis/zupa-krem-z-dyni-29"
+  },
+  {
+    "name": "Tortilla z kurczakiem",
+    "ingredients": [
+      "tortilla",
+      "pierś z kurczaka",
+      "sałata",
+      "pomidor",
+      "jogurt naturalny"
+    ],
+    "optional_ingredients": [
+      "papryka",
+      "ogórek",
+      "czosnek",
+      "majonez",
+      "przyprawa gyros",
+      "sól",
+      "pieprz"
+    ],
+    "url": "https://poprostupycha.com.pl/przepis/tortilla-z-kurczakiem/"
+  },
+  {
+    "name": "Leniwe pierogi",
+    "ingredients": [
+      "twaróg",
+      "mąka",
+      "jajko",
+      "cukier",
+      "masło",
+      "sól"
+    ],
+    "optional_ingredients": [],
+    "url": "https://www.doradcasmaku.pl/przepis-pierogi-leniwe-3-276412"
+  },
+  {
+    "name": "Makaron z serem i szynką",
+    "ingredients": [
+      "makaron",
+      "ser żółty",
+      "szynka",
+      "śmietana"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "sól",
+      "masło",
+      "świeże zioła"
+    ],
+    "url": "https://smaki.pl/przepisy/szybki-przepis/10969369/ciagnacy-sie-ser-i-aromatyczne-dodatki-ten-sycacy-makaron-zrobisz-w-15-minut.html"
+  },
+  {
+    "name": "Jajka sadzone z chlebem",
+    "ingredients": [
+      "jajko",
+      "chleb",
+      "masło",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "natka pietruszki"
+    ],
+    "url": "https://pichcik.pl/przepisy/jajka-sadzone-klasyczne-z-maslem-i-chrupiacym-chlebem"
+  },
+  {
+    "name": "Koktajl bananowy",
+    "ingredients": [
+      "banan",
+      "mleko",
+      "miód",
+      "płatki owsiane"
+    ],
+    "optional_ingredients": [],
+    "url": "https://www.mojegotowanie.pl/przepis/koktajl-bananowy-3"
+  },
+  {
+    "name": "Pizza na tortilli",
+    "ingredients": [
+      "tortilla",
+      "przecier pomidorowy",
+      "mozzarella",
+      "szynka",
+      "oregano"
+    ],
+    "optional_ingredients": [
+      "pomidory koktajlowe",
+      "szpinak"
+    ],
+    "url": "https://fajnegotowanie.pl/przepis/pizza-z-tortili-na-patelni/"
+  },
+  {
+    "name": "Zupa jarzynowa",
+    "ingredients": [
+      "marchewka",
+      "pietruszka",
+      "ziemniak",
+      "seler",
+      "kapusta",
+      "bulion"
+    ],
+    "optional_ingredients": [
+      "por",
+      "cebula",
+      "liść laurowy",
+      "ziele angielskie",
+      "sól",
+      "pieprz"
+    ],
+    "url": "https://sylwiatomaszewska.pl/zupa-jarzynowa-przepis/"
+  },
+  {
+    "name": "Ryż z jabłkiem i cynamonem",
+    "ingredients": [
+      "ryż",
+      "mleko",
+      "jabłko",
+      "cynamon",
+      "cukier"
+    ],
+    "optional_ingredients": [],
+    "url": "https://www.doradcasmaku.pl/przepis-ryz-na-mleku-z-jablkiem-i-cynamonem-89195"
+  },
+  {
+    "name": "Kopytka",
+    "ingredients": [
+      "ziemniak",
+      "mąka",
+      "jajko",
+      "sól"
+    ],
+    "optional_ingredients": [],
+    "url": "https://www.mojegotowanie.pl/przepis/kopytka-2"
+  },
+  {
+    "name": "Zupa mleczna z makaronem",
+    "ingredients": [
+      "mleko",
+      "makaron",
+      "cukier"
+    ],
+    "optional_ingredients": [
+      "masło",
+      "sól"
+    ],
+    "url": "https://beszamel.se.pl/przepisy/sniadania/zupa-mleczna-z-makaronem-smak-dziecinstwa-w-najprostszym-wydaniu-tylko-3-skladniki-re-j3Ld-4Lvt-2o1v.html"
+  },
+  {
+    "name": "Kanapka z pastą jajeczną",
+    "ingredients": [
+      "chleb",
+      "jajko",
+      "majonez",
+      "szczypiorek",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "pomidor"
+    ],
+    "url": "https://magazyn-kuchnia.pl/magazyn-kuchnia/7,182714,29181209,kanapki-z-pasta-jajeczna.html?disableRedirects=true"
+  },
+  {
+    "name": "Pieczone ziemniaki",
+    "ingredients": [
+      "ziemniak",
+      "olej",
+      "czosnek",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "papryka słodka",
+      "tymianek",
+      "natka pietruszki"
+    ],
+    "url": "https://zesmakiemnaty.pl/pieczone-ziemniaki-chrupiace-z-piekarnika/"
+  },
+  {
+    "name": "Jajko w koszulce z awokado",
+    "ingredients": [
+      "jajko",
+      "awokado",
+      "chleb",
+      "ocet",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "masło",
+      "sok z cytryny"
+    ],
+    "url": "https://kuchnia.fakt.pl/przepisy/sniadanie/chrupiace-tosty-z-awokado-i-jajkiem-w-koszulce/13tby2t"
+  },
+  {
+    "name": "Kotlety mielone",
+    "ingredients": [
+      "mięso mielone",
+      "jajko",
+      "cebula",
+      "bułka tarta",
+      "olej",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "bułka"
+    ],
+    "url": "https://www.mojegotowanie.pl/przepis/kotlety-mielone-1"
+  },
+  {
+    "name": "Gołąbki w sosie pomidorowym",
+    "ingredients": [
+      "kapusta",
+      "mięso mielone",
+      "ryż",
+      "przecier pomidorowy",
+      "cebula",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "majeranek"
+    ],
+    "url": "https://fajnegotowanie.pl/przepis/golabki-w-sosie-pomidorowym/"
+  },
+  {
+    "name": "Bigos",
+    "ingredients": [
+      "kapusta kiszona",
+      "kapusta",
+      "kiełbasa",
+      "boczek",
+      "cebula"
+    ],
+    "optional_ingredients": [
+      "mięso wieprzowe",
+      "marchewka",
+      "koncentrat pomidorowy",
+      "olej",
+      "liść laurowy",
+      "ziele angielskie",
+      "majeranek",
+      "sól",
+      "pieprz"
+    ],
+    "url": "https://fajnegotowanie.pl/przepis/bigos-tradycyjny/"
+  },
+  {
+    "name": "Zupa grzybowa",
+    "ingredients": [
+      "suszone grzyby",
+      "ziemniak",
+      "marchewka",
+      "cebula",
+      "śmietana",
+      "bulion",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "olej",
+      "tymianek",
+      "majeranek",
+      "cząber",
+      "pieprz"
+    ],
+    "url": "https://www.mojegotowanie.pl/przepis/zupa-grzybowa2"
+  },
+  {
+    "name": "Barszcz czerwony",
+    "ingredients": [
+      "burak",
+      "bulion",
+      "czosnek",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "cytryna",
+      "ocet",
+      "suszone grzyby",
+      "majeranek",
+      "cukier"
+    ],
+    "url": "https://aniagotuje.pl/przepis/barszcz-czerwony"
+  },
+  {
+    "name": "Sałatka jarzynowa",
+    "ingredients": [
+      "ziemniak",
+      "marchewka",
+      "pietruszka",
+      "jajko",
+      "ogórek kiszony",
+      "groszek",
+      "majonez",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "cebula",
+      "jabłko",
+      "musztarda"
+    ],
+    "url": "https://www.mojegotowanie.pl/przepis/tradycyjna-salatka-jarzynowa-z-majonezem"
+  },
+  {
+    "name": "Kurczak w sosie śmietanowym",
+    "ingredients": [
+      "pierś z kurczaka",
+      "śmietana",
+      "cebula",
+      "czosnek",
+      "olej",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "pieprz",
+      "oregano",
+      "koperek",
+      "kolendra",
+      "estragon"
+    ],
+    "url": "https://www.mojegotowanie.pl/przepis/piers-z-kurczaka-w-sosie-smietanowo-ziolowym"
+  },
+  {
+    "name": "Makaron z tuńczykiem",
+    "ingredients": [
+      "makaron",
+      "tuńczyk z puszki",
+      "pomidor z puszki",
+      "cebula",
+      "czosnek",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "oliwa z oliwek",
+      "pieprz",
+      "oregano",
+      "natka pietruszki",
+      "ser żółty"
+    ],
+    "url": "https://pieprzyczfantazja.pl/2020/01/makaron-z-tunczykiem-w-pomidorach-szybki-obiad-z-puszki-ktory-zawsze-sie-udaje/"
+  },
+  {
+    "name": "Frytki z piekarnika",
+    "ingredients": [
+      "ziemniak",
+      "olej",
+      "papryka słodka",
+      "sól"
+    ],
+    "optional_ingredients": [
+      "cukier puder",
+      "zioła prowansalskie"
+    ],
+    "url": "https://przepisy.lidl.pl/przepis/frytki-z-piekarnika"
+  },
+  {
+    "name": "Naleśniki z serem",
+    "ingredients": [
+      "mąka",
+      "mleko",
+      "jajko",
+      "twaróg",
+      "cukier",
+      "olej"
+    ],
+    "optional_ingredients": [
+      "sól",
+      "cukier puder",
+      "cukier waniliowy",
+      "śmietana",
+      "jogurt naturalny"
+    ],
+    "url": "https://zesmakiemnaty.pl/nalesniki-z-twarogiem-na-slodko/"
+  },
+  {
+    "name": "Gofry",
+    "ingredients": [
+      "mąka",
+      "mleko",
+      "jajko",
+      "cukier",
+      "masło",
+      "proszek do pieczenia"
+    ],
+    "optional_ingredients": [
+      "sól"
+    ],
+    "url": "https://kuchniaagaty.pl/przepisy/gofry-przepis-podstawowy"
+  },
+  {
+    "name": "Kanapka z hummusem",
+    "ingredients": [
+      "chleb",
+      "hummus",
+      "ogórek",
+      "pomidor"
+    ],
+    "optional_ingredients": [
+      "sałata",
+      "rzodkiewka",
+      "oliwa z oliwek",
+      "sól",
+      "pieprz"
+    ],
+    "url": "https://krecemieszamismakuje.pl/pelnoziarnista-kanapka-z-hummusem-i-warzywami/"
   }
 ]
